@@ -116,6 +116,8 @@ SELECT * FROM (                                            -- top 1 per group
 
 ## Function
 
+30 examples to run: [04_functions_procedures_triggers.sql](04_functions_procedures_triggers.sql).
+
 ```sql
 CREATE OR REPLACE FUNCTION add_tax(p_amount numeric, p_rate numeric DEFAULT 0.2)
 RETURNS numeric LANGUAGE plpgsql IMMUTABLE AS $$
