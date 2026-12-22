@@ -30,7 +30,7 @@ Then: [21. MySQL and SQL Server differences](#21-mysql-and-sql-server-difference
 You need PostgreSQL 14 or newer. With Docker:
 
 ```bash
-docker run --name sqltut -e POSTGRES_PASSWORD=secret -p 5432:5432 -d postgres:17
+docker run --name sqltut -e POSTGRES_PASSWORD=secret -p 127.0.0.1:5432:5432 -d postgres:17
 sleep 5     # give the server time to start
 docker cp 01_setup.sql sqltut:/tmp/setup.sql
 docker exec -it sqltut psql -U postgres -f /tmp/setup.sql
