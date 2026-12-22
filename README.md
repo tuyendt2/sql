@@ -11,6 +11,7 @@ From the first `SELECT` to triggers, procedures, functions, batch jobs and cachi
 | [SQL_GUIDE.md](SQL_GUIDE.md) | The tutorial: 22 chapters with real query output and exercises. Start here |
 | [SQL_CHEATSHEET.md](SQL_CHEATSHEET.md) | Short syntax, memory tricks and flash cards |
 | [01_setup.sql](01_setup.sql) | Builds the practice database. Run it again to reset |
+| [04_functions_procedures_triggers.sql](04_functions_procedures_triggers.sql) | 30 runnable examples with their results, from easy to hard. Needs no setup |
 
 You need PostgreSQL 14 or newer (15 for the `MERGE` example).
 

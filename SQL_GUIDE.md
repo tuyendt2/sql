@@ -879,6 +879,8 @@ Session A locks row 1 and wants row 2. Session B locks row 2 and wants row 1. Po
 
 A function takes inputs, returns a value and can be used inside a query.
 
+**Want more practice?** [04_functions_procedures_triggers.sql](04_functions_procedures_triggers.sql) has 30 more examples you can run: 11 functions, 8 procedures and 11 triggers.
+
 ### SQL functions: one query with a name
 
 ```sql
@@ -1051,6 +1053,8 @@ SELECT count_where('orders', 'status', 'paid') AS paid_orders;
 
 ## 15. Procedures
 
+More examples: part 2 of [04_functions_procedures_triggers.sql](04_functions_procedures_triggers.sql), including money transfers, cursors and payroll.
+
 | | Function | Procedure |
 |---|---|---|
 | Run with | `SELECT f()` | `CALL p()` |
@@ -1134,6 +1138,8 @@ GROUP BY o.order_id;
 Failed attempts still use up an id, so gaps in id numbers are normal.
 
 ## 16. Triggers
+
+More examples: part 3 of [04_functions_procedures_triggers.sql](04_functions_procedures_triggers.sql), including soft delete, views and checks at `COMMIT`.
 
 A trigger runs a function automatically when a table changes. In PostgreSQL you need two parts: a **trigger function**, then a **trigger** that attaches it.
 
